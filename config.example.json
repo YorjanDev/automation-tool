@@ -1,0 +1,11 @@
+{
+  "profile": "default",
+  "threshold": 0.85,
+  "interval": 0.1,
+  "roi": null,
+  "template_size": 40,
+  "capture": "auto",
+  "monitor": 1,
+  "max_iterations": null,
+  "max_duration": null
+}
